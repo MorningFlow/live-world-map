@@ -1,0 +1,251 @@
+{
+  "headMap": {
+    "type": "label",
+    "value": "Map"
+  },
+  "dayStyle": {
+    "type": "dropdown",
+    "value": 0,
+    "text": "Daytime colours",
+    "items": [
+      "Natural",
+      "Slate"
+    ]
+  },
+  "brightness": {
+    "type": "slider",
+    "min": 50,
+    "max": 130,
+    "step": 1,
+    "tick": 81,
+    "value": 100,
+    "text": "Brightness (%)"
+  },
+  "cityLights": {
+    "type": "slider",
+    "min": 0,
+    "max": 150,
+    "step": 1,
+    "tick": 151,
+    "value": 100,
+    "text": "City lights (%)"
+  },
+  "lineColor": {
+    "type": "color",
+    "value": "#FFBD42",
+    "text": "Sunrise / sunset line"
+  },
+  "borders": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Country borders"
+  },
+  "stars": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Stars"
+  },
+  "showSun": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Sun"
+  },
+  "showMoon": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Moon"
+  },
+  "headTime": {
+    "type": "label",
+    "value": "Time and dates"
+  },
+  "timeFormat": {
+    "type": "dropdown",
+    "value": 0,
+    "text": "Clock",
+    "items": [
+      "12-hour (AM/PM)",
+      "24-hour"
+    ]
+  },
+  "showWeekday": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Weekday next to the time"
+  },
+  "showMidnight": {
+    "type": "checkbox",
+    "value": true,
+    "text": "12 AM line and dates"
+  },
+  "lowerDates": {
+    "type": "checkbox",
+    "value": false,
+    "text": "Move the 12 AM dates down"
+  },
+  "lowerBy": {
+    "type": "slider",
+    "min": 3,
+    "max": 100,
+    "step": 1,
+    "tick": 98,
+    "value": 100,
+    "text": "How far down (100% = bottom of the screen)"
+  },
+  "showDateLine": {
+    "type": "checkbox",
+    "value": true,
+    "text": "International Date Line"
+  },
+  "headPins": {
+    "type": "label",
+    "value": "City labels"
+  },
+  "labelSize": {
+    "type": "slider",
+    "min": 80,
+    "max": 110,
+    "step": 1,
+    "tick": 31,
+    "value": 100,
+    "text": "Size (%)"
+  },
+  "dayPin": {
+    "type": "color",
+    "value": "#FFA51F",
+    "text": "Pin colour by day"
+  },
+  "nightPin": {
+    "type": "color",
+    "value": "#4A46D6",
+    "text": "Pin colour by night"
+  },
+  "headAdd": {
+    "type": "label",
+    "value": "Add your own cities (type a name, clear the box to remove it)"
+  },
+  "addCity1": {
+    "type": "textbox",
+    "value": "",
+    "text": "City 1",
+    "help": "For example: Pune. Not listed? Type: Name, latitude, longitude, time zone. For example: Nainital, 29.38, 79.46, Asia/Kolkata"
+  },
+  "addCity2": {
+    "type": "textbox",
+    "value": "",
+    "text": "City 2",
+    "help": "For example: Pune. Not listed? Type: Name, latitude, longitude, time zone. For example: Nainital, 29.38, 79.46, Asia/Kolkata"
+  },
+  "addCity3": {
+    "type": "textbox",
+    "value": "",
+    "text": "City 3",
+    "help": "For example: Pune. Not listed? Type: Name, latitude, longitude, time zone. For example: Nainital, 29.38, 79.46, Asia/Kolkata"
+  },
+  "addCity4": {
+    "type": "textbox",
+    "value": "",
+    "text": "City 4",
+    "help": "For example: Pune. Not listed? Type: Name, latitude, longitude, time zone. For example: Nainital, 29.38, 79.46, Asia/Kolkata"
+  },
+  "addCity5": {
+    "type": "textbox",
+    "value": "",
+    "text": "City 5",
+    "help": "For example: Pune. Not listed? Type: Name, latitude, longitude, time zone. For example: Nainital, 29.38, 79.46, Asia/Kolkata"
+  },
+  "headCities": {
+    "type": "label",
+    "value": "Ready-made cities"
+  },
+  "cityLosAngeles": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Los Angeles"
+  },
+  "cityNewYork": {
+    "type": "checkbox",
+    "value": true,
+    "text": "New York"
+  },
+  "citySaoPaulo": {
+    "type": "checkbox",
+    "value": true,
+    "text": "São Paulo"
+  },
+  "cityLondon": {
+    "type": "checkbox",
+    "value": true,
+    "text": "London"
+  },
+  "cityCairo": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Cairo"
+  },
+  "cityDubai": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Dubai"
+  },
+  "cityMumbai": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Mumbai"
+  },
+  "citySingapore": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Singapore"
+  },
+  "cityTokyo": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Tokyo"
+  },
+  "citySydney": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Sydney"
+  },
+  "cityHonolulu": {
+    "type": "checkbox",
+    "value": false,
+    "text": "Honolulu"
+  },
+  "cityMexicoCity": {
+    "type": "checkbox",
+    "value": false,
+    "text": "Mexico City"
+  },
+  "cityBuenosAires": {
+    "type": "checkbox",
+    "value": false,
+    "text": "Buenos Aires"
+  },
+  "cityJohannesburg": {
+    "type": "checkbox",
+    "value": false,
+    "text": "Johannesburg"
+  },
+  "cityMoscow": {
+    "type": "checkbox",
+    "value": false,
+    "text": "Moscow"
+  },
+  "cityDelhi": {
+    "type": "checkbox",
+    "value": false,
+    "text": "Delhi"
+  },
+  "cityPerth": {
+    "type": "checkbox",
+    "value": false,
+    "text": "Perth"
+  },
+  "cityAuckland": {
+    "type": "checkbox",
+    "value": false,
+    "text": "Auckland"
+  }
+}

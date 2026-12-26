@@ -1,0 +1,44 @@
+Asia/Kolkata: Mumbai=Bombay 19.08 72.88; Delhi=New Delhi 28.61 77.21; Bengaluru=Bangalore 12.97 77.59; Hyderabad 17.39 78.49; Chennai=Madras 13.08 80.27; Kolkata=Calcutta 22.57 88.36; Pune=Poona 18.52 73.86; Ahmedabad 23.02 72.57; Surat 21.17 72.83; Jaipur 26.91 75.79; Lucknow 26.85 80.95; Kanpur 26.45 80.33; Nagpur 21.15 79.09; Indore 22.72 75.86; Bhopal 23.26 77.41; Patna 25.59 85.14; Vadodara=Baroda 22.31 73.18; Ludhiana 30.90 75.86; Agra 27.18 78.01; Nashik 19.99 73.79; Varanasi=Banaras 25.32 82.97; Srinagar 34.08 74.80; Amritsar 31.63 74.87; Chandigarh 30.73 76.78; Guwahati 26.14 91.74; Kochi=Cochin 9.97 76.28; Thiruvananthapuram=Trivandrum 8.52 76.94; Coimbatore 11.02 76.96; Madurai 9.93 78.12; Mysuru=Mysore 12.30 76.64; Mangaluru=Mangalore 12.91 74.86; Visakhapatnam=Vizag 17.69 83.22; Vijayawada 16.51 80.65; Bhubaneswar 20.30 85.82; Ranchi 23.34 85.31; Raipur 21.25 81.63; Dehradun 30.32 78.03; Goa=Panaji 15.49 73.83; Rajkot 22.30 70.80; Jodhpur 26.24 73.02; Udaipur 24.58 73.71; Kozhikode=Calicut 11.26 75.78; Gurugram=Gurgaon 28.46 77.03; Noida 28.54 77.39
+America/New_York: New York=NYC,New York City 40.71 -74.01; Washington=Washington DC 38.91 -77.04; Boston 42.36 -71.06; Miami 25.76 -80.19; Atlanta 33.75 -84.39; Philadelphia 39.95 -75.17; Orlando 28.54 -81.38; Charlotte 35.23 -80.84; Cleveland 41.50 -81.69; Pittsburgh 40.44 -80.00
+America/Chicago: Chicago 41.88 -87.63; Houston 29.76 -95.37; Dallas 32.78 -96.80; Austin 30.27 -97.74; San Antonio 29.42 -98.49; New Orleans 29.95 -90.07; Minneapolis 44.98 -93.27; St. Louis=Saint Louis 38.63 -90.20; Kansas City 39.10 -94.58; Nashville 36.16 -86.78
+America/Denver: Denver 39.74 -104.99; Salt Lake City 40.76 -111.89; Albuquerque 35.08 -106.65
+America/Phoenix: Phoenix 33.45 -112.07
+America/Los_Angeles: Los Angeles=LA 34.05 -118.24; San Francisco=SF 37.77 -122.42; Seattle 47.61 -122.33; San Diego 32.72 -117.16; Las Vegas 36.17 -115.14; Portland 45.52 -122.68; San Jose 37.34 -121.89; Sacramento 38.58 -121.49
+America/Toronto: Toronto 43.65 -79.38; Montreal 45.50 -73.57; Ottawa 45.42 -75.70; Quebec City 46.81 -71.21
+America/Vancouver: Vancouver 49.28 -123.12
+America/Edmonton: Calgary 51.05 -114.07; Edmonton 53.55 -113.49
+America/Mexico_City: Mexico City 19.43 -99.13; Guadalajara 20.67 -103.35
+America/Monterrey: Monterrey 25.67 -100.31
+America/Sao_Paulo: São Paulo 23.55S -46.63; Rio de Janeiro=Rio 22.91S -43.17; Brasília 15.79S -47.88; Belo Horizonte 19.92S -43.94; Porto Alegre 30.03S -51.23
+America/Guayaquil: Quito 0.18S -78.47
+America/Bogota: Medellín 6.24 -75.58
+Europe/London: London 51.51 -0.13; Manchester 53.48 -2.24; Birmingham 52.48 -1.90; Edinburgh 55.95 -3.19; Glasgow 55.86 -4.25; Liverpool 53.41 -2.98; Leeds 53.80 -1.55
+Europe/Paris: Paris 48.86 2.35; Marseille 43.30 5.37; Lyon 45.76 4.84; Nice 43.70 7.27
+Europe/Berlin: Berlin 52.52 13.40; Munich 48.14 11.58; Frankfurt 50.11 8.68; Hamburg 53.55 9.99; Cologne 50.94 6.96; Stuttgart 48.78 9.18
+Europe/Madrid: Barcelona 41.39 2.17; Valencia 39.47 -0.38; Seville 37.39 -5.98
+Europe/Rome: Milan 45.46 9.19; Naples 40.85 14.27; Venice 45.44 12.33; Florence 43.77 11.26
+Europe/Zurich: Geneva 46.20 6.14
+Europe/Lisbon: Porto 41.15 -8.61
+Europe/Warsaw: Krakow 50.06 19.94
+Europe/Moscow: Moscow 55.76 37.62; Saint Petersburg=St Petersburg 59.94 30.31
+Asia/Dubai: Dubai 25.20 55.27; Abu Dhabi 24.45 54.38; Sharjah 25.35 55.40
+Asia/Riyadh: Jeddah 21.49 39.19; Mecca 21.39 39.86; Medina 24.52 39.57
+Asia/Jerusalem: Tel Aviv 32.09 34.78
+Asia/Karachi: Lahore 31.52 74.36; Islamabad 33.68 73.05
+Asia/Dhaka: Chittagong 22.36 91.78
+Asia/Shanghai: Beijing=Peking 39.90 116.41; Guangzhou=Canton 23.13 113.26; Shenzhen 22.54 114.06; Chengdu 30.57 104.07; Chongqing 29.56 106.55; Wuhan 30.59 114.31; Xi'an=Xian 34.34 108.94; Hangzhou 30.27 120.16; Nanjing 32.06 118.80; Tianjin 39.34 117.36
+Asia/Tokyo: Osaka 34.69 135.50; Kyoto 35.01 135.77; Nagoya 35.18 136.91; Sapporo 43.06 141.35; Fukuoka 33.59 130.40; Hiroshima 34.39 132.46
+Asia/Seoul: Busan 35.18 129.08
+Asia/Ho_Chi_Minh: Ho Chi Minh City=Saigon 10.82 106.63; Hanoi 21.03 105.85
+Asia/Bangkok: Chiang Mai 18.79 98.98; Phuket 7.89 98.40
+Asia/Makassar: Bali=Denpasar 8.65S 115.22
+Asia/Jakarta: Surabaya 7.26S 112.75
+Asia/Manila: Cebu 10.32 123.89
+Australia/Brisbane: Gold Coast 28.02S 153.40
+Australia/Sydney: Canberra 35.28S 149.13
+Pacific/Auckland: Wellington 41.29S 174.78; Christchurch 43.53S 172.64
+Africa/Johannesburg: Cape Town 33.92S 18.42; Durban 29.86S 31.02; Pretoria 25.75S 28.19
+Africa/Lagos: Abuja 9.06 7.49
+Africa/Casablanca: Marrakesh=Marrakech 31.63 -7.99; Rabat 34.02 -6.84
+Africa/Cairo: Alexandria 31.20 29.92
+Europe/Istanbul: Ankara 39.93 32.86

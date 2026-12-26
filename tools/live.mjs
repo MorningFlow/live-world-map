@@ -1,0 +1,24 @@
+// Runs the wallpaper live in a visible-size headless Chrome: does the clock roll over, how many frames, how much CPU/GPU?
+import { spawn, execFile } from 'node:child_process'; import { mkdtempSync, rmSync, readFileSync, existsSync } from 'node:fs';
+import { tmpdir } from 'node:os'; import { join, resolve } from 'node:path'; import { pathToFileURL } from 'node:url';
+const prof = mkdtempSync(join(tmpdir(), 'wp-')), nap = ms => new Promise(r => setTimeout(r, ms));
+const ch = spawn('C:/Program Files/Google/Chrome/Application/chrome.exe', ['--headless=new', '--remote-debugging-port=0', '--user-data-dir=' + prof, '--no-first-run', '--window-size=1463,823', '--force-device-scale-factor=1.75', pathToFileURL(resolve('wallpaper/index.html')).href], { stdio: 'ignore' });
+setTimeout(() => { console.log('TIMEOUT'); ch.kill(); process.exit(1); }, 58000);
+const pf = join(prof, 'DevToolsActivePort'); while (!existsSync(pf) || !readFileSync(pf, 'utf8').includes('\n')) await nap(100);
+const port = readFileSync(pf, 'utf8').split('\n')[0]; await nap(1500);
+const tab = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()).find(t => t.type === 'page');
+const ws = new WebSocket(tab.webSocketDebuggerUrl); await new Promise(r => ws.onopen = r);
+let id = 0; const wait = {}; ws.onmessage = m => { const d = JSON.parse(m.data); wait[d.id]?.(d.result?.result?.value ?? JSON.stringify(d)); };
+const ev = e => new Promise(r => { wait[++id] = r; ws.send(JSON.stringify({ id, method: 'Runtime.evaluate', params: { expression: e, awaitPromise: true, returnByValue: true } })); });
+console.log('gpu:', await ev(`(()=>{const x=gl.getExtension('WEBGL_debug_renderer_info');return x?gl.getParameter(x.UNMASKED_RENDERER_WEBGL):'?'})()`));
+await nap(12000);
+await ev(`window.__n=0;(()=>{const d=gl.drawArrays.bind(gl);gl.drawArrays=(...a)=>{window.__n++;d(...a)}})()`);
+const ps = `$ids=(Get-CimInstance Win32_Process -Filter "Name='chrome.exe'" | ? {$_.CommandLine -like '*${prof.split('\\').pop()}*'}).ProcessId; $c0=(Get-Process -Id $ids -ea 0 | Measure-Object CPU -Sum).Sum; $s=(Get-Counter '\\GPU Engine(*engtype_3D)\\Utilization Percentage' -SampleInterval 1 -MaxSamples 10 -ea 0); $c1=(Get-Process -Id $ids -ea 0 | Measure-Object CPU -Sum).Sum; $g=$s | % { ($_.CounterSamples | ? { $n=$_.InstanceName; $ids | ? { $n -like "pid_$($_)_*" } } | Measure-Object CookedValue -Sum).Sum }; "gpu 3D avg % " + [math]::Round(($g | Measure-Object -Average).Average,2) + " | cpu seconds used over ~10 s " + [math]::Round($c1-$c0,2) + " | processes " + $ids.Count`;
+const n0 = await ev('__n'), t0 = Date.now();
+const load = await new Promise(r => execFile('powershell', ['-NoProfile', '-Command', ps], (e, o, x) => r((o || '') + (x || '').slice(0, 300))));
+console.log(load.trim(), '| frames/s', (((await ev('__n')) - n0) / ((Date.now() - t0) / 1000)).toFixed(1));
+const read = () => ev(`pins.map(p=>p.time.textContent).join(' ')`), a = await read(), left = 60 - new Date().getSeconds();
+console.log('before minute change:', a, `(waiting ${Math.min(left + 2, 30)} s)`);
+if (left > 28) { await ev(`(()=>{const D=Date,o=${(left - 3) * 1000};window.Date=class extends D{constructor(...a){a.length?super(...a):super(D.now()+o)}static now(){return D.now()+o}}})()`); await nap(6000); } else await nap(left * 1000 + 2000);
+console.log('after minute change: ', await read());
+ch.kill(); await nap(600); try { rmSync(prof, { recursive: true, force: true, maxRetries: 5 }); } catch {} process.exit(0);

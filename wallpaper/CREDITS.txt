@@ -1,0 +1,4 @@
+Night lights: NASA Earth Observatory / NOAA NGDC, Earth at Night 2012 (Suomi NPP VIIRS)
+Daytime map: NASA Blue Marble Next Generation, January 2004
+Borders and coastlines: Natural Earth (public domain), via world-atlas
+Font: Montserrat, SIL Open Font License 1.1
